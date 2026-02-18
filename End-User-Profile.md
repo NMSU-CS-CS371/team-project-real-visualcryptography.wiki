@@ -1,5 +1,5 @@
 
-***
+***Test
 The end user is able to take images located in the same directory and encode and decode their messages. 
 
 
