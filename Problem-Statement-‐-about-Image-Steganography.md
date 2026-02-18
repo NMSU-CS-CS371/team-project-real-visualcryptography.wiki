@@ -17,8 +17,8 @@ As the name suggests, Image steganography is only limited to images.
 
 
 # Quantified Value Proposition
-Image steganography provides both security and convenience. When it comes to security, the hidden information is imbedded within an image which provides an extra layer of security. Additionally, image steganography provides convenience by allowing flexibility for users to choose both their images and messages they want to encode. 
+Image steganography provides both security and convenience. When it comes to security, the hidden information is imbedded within an image which provides an extra layer of security. Additionally, image steganography provides convenience by allowing flexibility for users to choose both their images and messages they want to encode. Our system is locally run, giving users the advantage of operating the program without interruptions.
 
 
 # Product Core
-Our system is locally run, allowing users the advantage
+There are countless capabilities that can be added to enhance our program but at its core, the program must be able to take a specified image and encode it with information my modifying the least significant bit (LSB). Additionally, the program must output an encoded image which can then be stored by the user.
