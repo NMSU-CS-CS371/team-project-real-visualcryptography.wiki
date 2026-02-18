@@ -22,4 +22,4 @@ Our system is run locally, giving users the advantage of operating the program w
 
 
 # Minimum Viable Product
-There are countless capabilities that can be added to enhance our program but at its core, the program must be able to take a specified image and encode it with information my modifying the least significant bit (LSB). Additionally, the program must output an encoded image which can then be stored by the user.
+There are countless capabilities that can be added to enhance our program but at its core, the program must be able to take a specified image and encode it with information by modifying the least significant bit (LSB). Additionally, the program must output an encoded image which can then be stored by the user.
