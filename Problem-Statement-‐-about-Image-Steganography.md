@@ -7,4 +7,10 @@ In its simplest form, Image steganography is an encryption method that is design
 <img width="991" height="595" alt="image" src="https://github.com/user-attachments/assets/6120beb6-9f38-4188-bcb1-e99c969a9a24" />
 
 
-test
+# End User Profile
+The end user is able to take images located in the same directory and encode and decode their messages. 
+
+
+
+
+As the name suggests, Image steganography is only limited to images.
