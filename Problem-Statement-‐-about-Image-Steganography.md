@@ -14,3 +14,7 @@ The end user is able to take images located in the same directory and encode and
 
 
 As the name suggests, Image steganography is only limited to images.
+
+
+# Quantified Value Proposition
+Image steganography provides both security and convenience. When it comes to security, the hidden information is imbedded within the image which provides an extra layer of security. Additionally, image steganography provides convenience by allowing flexibility for users to choose both their images and messages.
