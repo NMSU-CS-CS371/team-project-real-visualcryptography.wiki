@@ -8,17 +8,18 @@ In its simplest form, Image steganography is an encryption method that is design
 
 
 # End User Profile
-The end user is able to take images located in the same directory and encode and decode their messages. 
+The end user is able to take images located in the same directory and encode and decode their messages. As the name suggests, Image steganography is only limited to images, but the system is flexible and allows users to encode/decode in various image formats.
 
 
-
-
-As the name suggests, Image steganography is only limited to images.
 
 
 # Quantified Value Proposition
-Image steganography provides both security and convenience. When it comes to security, the hidden information is imbedded within an image which provides an extra layer of security. Additionally, image steganography provides convenience by allowing flexibility for users to choose both their images and messages they want to encode. Our system is locally run, giving users the advantage of operating the program without interruptions.
+Image steganography provides both security and convenience. When it comes to security, the hidden information is imbedded within an image which provides an extra layer of security. Additionally, image steganography provides convenience by allowing flexibility for users to choose both their images and messages they want to encode. 
 
 
 # Product Core
+Our system is locally run, giving users the advantage of operating the program without interruptions while providing enhanced security.
+
+
+# Minimum Viable Product
 There are countless capabilities that can be added to enhance our program but at its core, the program must be able to take a specified image and encode it with information my modifying the least significant bit (LSB). Additionally, the program must output an encoded image which can then be stored by the user.
