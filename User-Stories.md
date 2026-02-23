@@ -44,7 +44,11 @@ Story: As a user, I would like the program to run locally, so that my informatio
 
 Elaboration: Users must have confidence that their information is safe which is best achieved by running the program locally. Running the program locally avoids transmitting unnecessary information over the internet.
 
+Constraints:
 
+Effort Estimation:
+
+Acceptance Test:
 
 
 ### #4 - Image Size and Quality
