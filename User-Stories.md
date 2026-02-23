@@ -22,11 +22,18 @@ Acceptance Test:
 
 Story:
  As a user, I want to be able to use multiple file types so I can use any image.
+
 Elaboration:
  A user must be able to use the most common file types (png, jpeg, webp, etc.).
+
 Constraints:
+
+
 Effort Estimation:
+
+
 Acceptance Test:
+
 
 
 
