@@ -18,7 +18,7 @@ Acceptance Test:
 
 
 
-### #2 -
+### #2 - Image File Extensions
 
 Story:
  As a user, I want to be able to use multiple file types so I can use any image.
