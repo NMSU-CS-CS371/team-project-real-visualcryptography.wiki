@@ -47,13 +47,20 @@ Elaboration: Users must have confidence that their information is safe which is 
 
 
 
-### #4 -
+### #4 - Image Size and Quality
 
 Story:
+ As a user I want to be able to upload any image and get an image of the same size and quality.
+
 Elaboration:
+ If a user adds an image that image must be the same dimensions and have the same quality as before (not blurry or sharp).
+
 Constraints:
+
 Effort Estimation:
+
 Acceptance Test:
+
 
 
 ### #5 -
