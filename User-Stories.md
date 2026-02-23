@@ -86,6 +86,7 @@ Acceptance Test:
 Story: As a user, I would like the program to properly decode an image so that I can retrieve accurate information.
 
 Elaboration: Users must have confidence that the information embedded in the image is accurate.
+
 Constraints:
 
 Effort Estimation:
