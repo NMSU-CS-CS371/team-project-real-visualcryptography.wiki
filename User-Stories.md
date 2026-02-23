@@ -63,19 +63,23 @@ Acceptance Test:
 
 
 
-### #5 -
+### #5 - Encoding
 
-Story:
-Elaboration:
+Story: As a user, I would like the program to properly encode the image so that I can use it at a later time to retrieve information.
+
+Elaboration: The program must allow users to encode their images which can then be use at a later time to retrieve information.
+
 Constraints:
 Effort Estimation:
 Acceptance Test:
 
 
-### #6 -
+### #6 - Decode
 
-Story:
-Elaboration:
+Story: As a user, I would like the program to properly decode an image so that I can retrieve accurate information.
+
+Elaboration: Users must have confidence that the information embedded in the image is accurate.
 Constraints:
 Effort Estimation:
 Acceptance Test:
+
