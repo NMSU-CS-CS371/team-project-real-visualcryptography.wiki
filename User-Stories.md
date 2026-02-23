@@ -74,8 +74,11 @@ Story: As a user, I would like the program to properly encode the image so that 
 Elaboration: The program must allow users to encode their images which can then be use at a later time to retrieve information.
 
 Constraints:
+
 Effort Estimation:
+
 Acceptance Test:
+
 
 
 ### #6 - Decode
@@ -84,6 +87,9 @@ Story: As a user, I would like the program to properly decode an image so that I
 
 Elaboration: Users must have confidence that the information embedded in the image is accurate.
 Constraints:
+
 Effort Estimation:
+
 Acceptance Test:
+
 
