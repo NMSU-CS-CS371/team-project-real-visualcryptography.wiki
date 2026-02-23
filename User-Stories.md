@@ -67,7 +67,7 @@ Acceptance Test:
 
 
 
-### #5 - Encoding
+### #5 - Encode
 
 Story: As a user, I would like the program to properly encode the image so that I can use it at a later time to retrieve information.
 
