@@ -38,12 +38,16 @@ Acceptance Test:
 
 
 
-### #3 -
+### #3 - Locally Run
 
-Story:
-Elaboration:
+Story: As a user, I would like the program to run locally, so that my information is less susceptible to hacking
+
+Elaboration: Users must have confidence that their information is safe which is best achieved by running the program locally. Running the program locally avoids transmitting information over the internet.
+
 Constraints:
+
 Effort Estimation:
+
 Acceptance Test:
 
 
