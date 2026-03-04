@@ -24,9 +24,6 @@ Upon completion, we managed to accomplish basic input/output functionality. The 
 
 ## Team performance:
 
-After the sprint is over, describe what each team member contributed, and give a rough estimate of the percentage of contribution they made; all team members' percentages must add up to 100.
-
-
 As a two-man team we roughly contributed half and half for this particular sprint. The Scrum master Derek focused on starting the code and establishing a solid framework where additional capability can be added. Additionally, the scrum technical lead focused on documentation and establishing a schedule for future goals going forward.
 
 
