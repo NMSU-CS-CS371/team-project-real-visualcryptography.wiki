@@ -1,12 +1,3 @@
-<details>
-<summary>How do I dropdown?</summary>
-<br>
-This is how you dropdown.
-</details>
-
-
-
-
 # Sprint #1
 
 Sprint dates: 02/25/26 - 03/04/26
