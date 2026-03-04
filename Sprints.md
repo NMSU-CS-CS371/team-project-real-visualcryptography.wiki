@@ -24,7 +24,7 @@ Upon completion, we managed to accomplish basic input/output functionality. The 
 
 ## Team performance:
 
-As a two-man team we roughly contributed half and half for this particular sprint. The Scrum master Derek focused on starting the code and establishing a solid framework where additional capability can be added. Additionally, the scrum technical lead focused on documentation and establishing a schedule for future goals going forward.
+As a two-man team we roughly contributed half and half for this particular sprint. The Scrum master Derek focused on starting the code and establishing a solid framework where additional capability can be added. Additionally, the scrum technical lead Dante focused on documentation and establishing a schedule for future goals going forward.
 
 
 ## Sprint reflection:
