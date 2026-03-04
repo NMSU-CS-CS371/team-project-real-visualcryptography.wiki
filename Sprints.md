@@ -85,7 +85,7 @@ For this particular sprint, our goal is to accomplish the decode capability. At 
 Sprint dates: 03/25/26 - 04/01/26
 
 ### Sprint goals:
-For this particular sprint, we aim to work towards establishing a basic user interface which eliminates the tedious and complicated process of using the command line. Our overall goal for this sprint is an extremely simple interface that will allow users to choose a particular photo and then perform either encode/decode depending on their needs.
+For this particular sprint, we aim to work towards establishing a basic user interface which eliminates the tedious and complicated process of using the command line. Our overall goal for this sprint is to build an extremely simple interface that will allow users to choose a particular photo and then perform either encode/decode depending on their needs.
 
 ### Sprint scrum master: 
 
