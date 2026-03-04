@@ -37,7 +37,7 @@ Upon completion, we managed to accomplish our main goal of establishing basic in
 
 # Sprint #2:
 
-Sprint dates: 02/04/26 - 03/11/26
+Sprint dates: 03/04/26 - 03/11/26
 
 
 ### Sprint goals:
@@ -63,7 +63,7 @@ Derek Hyman
 
 # Sprint #3:
 
-Sprint dates: 02/11/26 - 03/18/26
+Sprint dates: 03/18/26 - 03/25/26
 
 
 ### Sprint goals:
@@ -79,9 +79,9 @@ Sprint dates: 02/11/26 - 03/18/26
 ### Sprint reflection:
 
 
-# Sprint #4:
+# Sprint #4: 
 
-Sprint dates: 
+Sprint dates: 03/25/26 - 04/01/26
 
 ### Sprint goals:
 
