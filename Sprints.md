@@ -8,26 +8,26 @@ For this particular sprint, our goal is to establish a framework for the input a
 
 
 
-## Sprint scrum master: 
+### Sprint scrum master: 
 Derek Hyman
 
 
-## Sprint technical lead: 
+### Sprint technical lead: 
 
 Dante Stevens
 
 
-## Sprint velocity:
+### Sprint velocity:
 
 Upon completion, we managed to accomplish basic input/output functionality. The functionality we addressed corresponds to 3 of our user stores including story #1: image selection, #2: Image File Extensions, and #4: Image Size and Quality.
 
 
-## Team performance:
+### Team performance:
 
 As a two-man team we roughly contributed half and half for this particular sprint. The Scrum master Derek focused on starting the code and establishing a solid framework where additional capability can be added. Additionally, the scrum technical lead Dante focused on documentation and establishing a schedule for future goals going forward.
 
 
-## Sprint reflection:
+### Sprint reflection:
 
  After the sprint is over, describe what went well in the sprint, and what did not go well. Also describe any changes to work habits and management that you will make for the next sprint.
 
@@ -40,25 +40,25 @@ Upon completion, we managed to accomplish our main goal of establishing basic in
 Sprint dates: 02/04/26 - 03/11/26
 
 
-## Sprint goals:
+### Sprint goals:
 For this particular sprint, we aim to accomplish the actual functionality of the encode and decode capability. This is the main function of the program which entails modifying the least significant bit (LSB) of the input image.
 
-## Sprint scrum master: 
+### Sprint scrum master: 
 Dante Stevens
 
-## Sprint technical lead: 
+### Sprint technical lead: 
 Derek Hyman
 
 
-## Sprint velocity:
+### Sprint velocity:
 
 
 
 
-## Team performance:
+### Team performance:
 
 
 
-## Sprint reflection:
+### Sprint reflection:
 
 
