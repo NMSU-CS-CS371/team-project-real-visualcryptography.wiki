@@ -4,7 +4,7 @@ Sprint dates: 02/25/26 - 03/04/26
 
 ## Sprint goals:
 
-For this particular sprint, our goal is to establish a framework for the input and output of the program. Included in that is the ability of the program to be able to take various input extensions while retaining the integrity and quality.
+For this particular sprint, our goal is to establish a framework for the input and output of the program. Included in that is the ability of the program to be able to take various input extensions while retaining the integrity and quality of the image.
 
 
 
