@@ -4,7 +4,7 @@ Sprint goals:
 For this particular sprint, our goal is to establish a framework for the input and output of the program. Included in that is the ability of the program to be able to take various input extensions while retaining the integrity and quality.
 
 
-Sprint scrum master:
+Sprint scrum master: 
 Derek Hyman
 
 
