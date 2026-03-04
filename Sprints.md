@@ -33,7 +33,7 @@ As a two-man team we roughly contributed half and half for this particular sprin
 
 Upon completion, we managed to accomplish our main goal of establishing basic input/output functionality. We found the input aspect a bit challenging especially as it relates to taking various different file extensions as input. Going forward, we anticipate things going much smoother because we have now established a base upon which we can add additional functionality to address our remaining user stories.
 
-<br/>
+ 
 
 # Sprint #2:
 
