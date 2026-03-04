@@ -41,7 +41,7 @@ Sprint dates: 03/04/26 - 03/11/26
 
 
 ### Sprint goals:
-For this particular sprint, we aim to accomplish the actual functionality of the encode and decode capability. This is the main function of the program which entails modifying the least significant bit (LSB) of the input image.
+For this particular sprint, we aim to accomplish the actual functionality of the encode and decode capability. This is the main function of the program which entails modifying the least significant bit (LSB), storing that information and then modifying the bits to produce an output image. Additionally, we need a capability to decode which will essentially reverse the encoding process to return our original text.
 
 ### Sprint scrum master: 
 Dante Stevens
@@ -66,7 +66,8 @@ Derek Hyman
 Sprint dates: 03/18/26 - 03/25/26
 
 
-### Sprint goals:
+### Sprint goals:  
+For this particular sprint, we aim to work towards establishing a basic user interface which eliminates the tedious and complicated process of using the command line. Our overall goal for this sprint is an extremely simple interface that will allow users to choose a particular photo and then perform either encode/decode depending on their needs.
 
 ### Sprint scrum master: 
 
