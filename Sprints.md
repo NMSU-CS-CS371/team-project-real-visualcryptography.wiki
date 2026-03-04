@@ -62,3 +62,116 @@ Derek Hyman
 ### Sprint reflection:
 
 
+
+
+# Sprint #2:
+
+Sprint dates: 02/04/26 - 03/11/26
+
+
+### Sprint goals:
+For this particular sprint, we aim to accomplish the actual functionality of the encode and decode capability. This is the main function of the program which entails modifying the least significant bit (LSB) of the input image.
+
+### Sprint scrum master: 
+Dante Stevens
+
+### Sprint technical lead: 
+Derek Hyman
+
+
+### Sprint velocity:
+
+
+
+
+### Team performance:
+
+
+
+### Sprint reflection:
+
+
+# Sprint #2:
+
+Sprint dates: 02/04/26 - 03/11/26
+
+
+### Sprint goals:
+For this particular sprint, we aim to accomplish the actual functionality of the encode and decode capability. This is the main function of the program which entails modifying the least significant bit (LSB) of the input image.
+
+### Sprint scrum master: 
+Dante Stevens
+
+### Sprint technical lead: 
+Derek Hyman
+
+
+### Sprint velocity:
+
+
+
+
+### Team performance:
+
+
+
+### Sprint reflection:
+
+
+
+# Sprint #2:
+
+Sprint dates: 02/04/26 - 03/11/26
+
+
+### Sprint goals:
+For this particular sprint, we aim to accomplish the actual functionality of the encode and decode capability. This is the main function of the program which entails modifying the least significant bit (LSB) of the input image. Accomplishing the encode/decode capability addresses user stories #5 and #6.
+
+### Sprint scrum master: 
+Dante Stevens
+
+### Sprint technical lead: 
+Derek Hyman
+
+
+### Sprint velocity:
+
+
+
+
+### Team performance:
+
+
+
+### Sprint reflection:
+
+
+
+
+# Sprint # 3:
+
+Sprint dates: 02/11/26 - 03/18/26
+
+### Sprint goals:
+
+
+### Sprint scrum master
+
+
+### Sprint technical lead
+
+
+### Sprint velocity:
+
+
+### Team Performance:
+
+
+### Sprint Reflection:
+
+
+
+
+
+
+
