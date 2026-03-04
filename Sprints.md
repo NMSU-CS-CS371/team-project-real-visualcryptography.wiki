@@ -1,10 +1,3 @@
----
-layout: default
-title:
-nav_order: 5
-has_children: true
----
-
 
 # Sprint #1
 
