@@ -1,4 +1,4 @@
-Sprint dates: 02/11/26 - 03/03/26
+Sprint dates: 02/11/26 - 03/04/26
 
 Sprint goals: the planned work accomplishment for this sprint; include a description of what will be demonstrated in the working software increment.
 
