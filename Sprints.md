@@ -97,27 +97,3 @@ For this particular sprint, we aim to work towards establishing a basic user int
 
 ### Sprint reflection:
 
-
-
-# Sprint #5:
-
-Sprint dates: 
-
-### Sprint goals:
-
-### Sprint scrum master: 
-
-### Sprint technical lead: 
-
-### Sprint velocity:
-
-### Team performance:
-
-### Sprint reflection:
-
-
-
-
-
-
-
