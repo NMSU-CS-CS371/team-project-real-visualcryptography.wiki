@@ -1,3 +1,9 @@
+<details>
+<summary>Dropdown Title</summary>
+<br>
+Content inside the dropdown
+</details>
+
 # Sprint #1
 
 Sprint dates: 02/25/26 - 03/04/26
