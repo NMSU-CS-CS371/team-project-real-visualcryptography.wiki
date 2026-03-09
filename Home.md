@@ -13,7 +13,7 @@ Derek Hyman
 
 
 
-## Project Sections
+## Project Sections:
 
 - [[Problem Statement ‐ about Image Steganography]]
 - [[Non‐functional Requirements]]
