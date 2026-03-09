@@ -16,6 +16,6 @@ Derek Hyman
 ## Project Sections
 
 - [[Problem Statement ‐ about Image Steganography]]
+- [[Non‐functional Requirements]]
 - [[User-Stories]]
 - [[Sprints]]
-- [[Non‐functional Requirements]]
