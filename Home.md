@@ -15,7 +15,7 @@ Derek Hyman
 
 ## Project Sections
 
-- [[Visual Crytopgraphy]]
+- [[Problem Statement ‐ about Image Steganography]]
 - [[Sprint-2]]
 - [[User-Stories]]
 - [[Testing]]
