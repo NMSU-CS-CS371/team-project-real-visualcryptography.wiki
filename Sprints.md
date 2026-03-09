@@ -37,11 +37,13 @@ Upon completion, we managed to accomplish our main goal of establishing basic in
 
 # Sprint #2:
 
-Sprint dates: 03/04/26 - 03/11/26
+Sprint dates: 03/04/26 - 03/25/26
 
 
 ### Sprint goals:
-For this particular sprint, we aim to accomplish the actual functionality of the encode capability. This is the main function of the program which entails modifying the least significant bit (LSB), storing that information and modifying the bits to produce an output image with an encoded message. 
+For this particular sprint, we aim to accomplish the actual functionality of the encode capability. This is a key function of the program which entails taking an input, in this case an image and storing those as bits. From the stored bits, the encode portion will modify the least significant bit (LSB), to reflect a user message which can then be decoded at a different time. The user message can range from any text, but we anticipate it will be most useful for secret information such as passwords or pins, things of that nature.
+
+ 
 
 ### Sprint scrum master: 
 Dante Stevens
@@ -51,6 +53,7 @@ Derek Hyman
 
 
 ### Sprint velocity:
+
 
 
 ### Team performance:
@@ -85,7 +88,9 @@ For this particular sprint, our goal is to accomplish the decode capability. At 
 Sprint dates: 03/25/26 - 04/01/26
 
 ### Sprint goals:
-For this particular sprint, we aim to work towards establishing a basic user interface which eliminates the tedious and complicated process of using the command line. Our overall goal for this sprint is to build an extremely simple interface that will allow users to choose a particular photo and then perform either encode/decode depending on their needs.
+
+For this particular sprint, we aim to work towards integrating the encode and decode capability. At this point the encode/decode capability has been established but now we aim to get the two to work together seamlessly. The overall goal of this sprint is to refine the program and to ensure that all the moving parts work together in unison.
+
 
 ### Sprint scrum master: 
 
@@ -96,4 +101,29 @@ For this particular sprint, we aim to work towards establishing a basic user int
 ### Team performance:
 
 ### Sprint reflection:
+
+
+
+# Sprint #5:
+Sprint dates: 05/06/26
+
+### Sprint goals:
+
+For this particular sprint, we aim to work towards establishing a basic user interface that eliminates the tedious and complicated process of using the command line. Our overall goal for this sprint is to build an extremely simple interface that will allow users to choose a particular photo and then perform either encode/decode depending on their needs.
+
+
+### Sprint Scrum Master:
+
+
+### Sprint technical lead:
+
+
+### Sprint Velocity:
+
+
+
+### Team Performance:
+
+
+### Sprint Reflection:
 
