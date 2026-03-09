@@ -41,7 +41,7 @@ Sprint dates: 03/04/26 - 03/25/26
 
 
 ### Sprint goals:
-For this particular sprint, we aim to accomplish the actual functionality of the encode capability. This is a key function of the program which entails taking an input, in this case an image and storing those as bits. From the stored bits, the encode portion will modify the least significant bit (LSB), to reflect a user message which can then be decoded at a different time. The user message can range from any text, but we anticipate it will be most useful for secret information such as passwords or pins, things of that nature.
+For this particular sprint, we aim to accomplish the actual functionality of the encode capability. This is a key function of the program which entails taking an input, in this case an image and storing it as bits. From the stored bits, the encode portion will modify the least significant bit (LSB), to reflect a user message which can then be decoded at a different time. The user message can range from any text, but we anticipate it will be most useful for secret information such as passwords or pins, things of that nature.
 
  
 
