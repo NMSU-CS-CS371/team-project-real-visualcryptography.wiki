@@ -16,6 +16,6 @@ Derek Hyman
 ## Project Sections
 
 - [[Problem Statement ‐ about Image Steganography]]
-- [[Sprint-2]]
+- [[Sprints]]
 - [[User-Stories]]
 - [[Testing]]
