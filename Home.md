@@ -18,4 +18,4 @@ Derek Hyman
 - [[Problem Statement ‐ about Image Steganography]]
 - [[Sprints]]
 - [[User-Stories]]
-- [[Testing]]
+- [[Non-functional requirments]]
