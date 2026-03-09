@@ -1,3 +1,6 @@
+<details>
+<summary>Click to expand</summary>
+
 # Visual Cryptography:
 
 
