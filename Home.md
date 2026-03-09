@@ -3,7 +3,7 @@ Welcome to the team-project-real-visualcryptography wiki!
 
 ## Project Sections
 
-- [[Sprint-1]]
+- [[Visual Crytopgraphy]]
 - [[Sprint-2]]
 - [[User-Stories]]
 - [[Testing]]
