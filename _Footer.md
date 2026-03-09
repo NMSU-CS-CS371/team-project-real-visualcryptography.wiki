@@ -5,5 +5,5 @@
 
 
 # Team Members:
-Dante Stevens
+Dante Stevens and 
 Derek Hyman
