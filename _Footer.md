@@ -3,7 +3,7 @@
 
 # Visual Cryptography:
 
-
+</details>
 
 
 
