@@ -53,13 +53,16 @@ Derek Hyman
 
 
 ### Sprint velocity:
+Upon completion, our team managed to address two additional user stories including number five and six which correspond to the encode/decode capability of the program. Our program is now able to take an image and encode an image by modifying the least significant bit. Additionally, our decode capability can now take an image and ensure it has an encoded message and if it does it can then decode that image and output the text to the user.
 
 
 
 ### Team performance:
+For this particular sprint, our team's contribution was spread evenly across the various points we needed to address our sprint technical lead, Derek Hyman focused on modifying the code while the scrum master, Dante Stevens assisted where needed and completed the appropriate documentation.
 
 
 ### Sprint reflection:
+For this particular sprint, we managed to accomplish what we consider to be the most important part of our program which is the encode/decode capabilities. We made tremendous progress and we anticipate going forward will be much easier because our program now has a very strong framework which we can use to build on especially when it comes to adding an interface.
 
 
 
