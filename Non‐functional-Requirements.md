@@ -18,7 +18,7 @@ At its core, the program revolves around encoding and decoding messages which wi
 
 ### Performance:
 <!-- describe reasonable user expectations of performance for your product. -->
-The users of our program can expect a seamless process where they are able to simply take a desired image, encode it with a message and then decode at a later time of their choosing. We desire a very simple user interface where users can quickly use our program.
+The users of our program can expect a seamless process where they are able to simply take a desired image, encode it with a message and then decode it at a time of their choosing. We desire a very simple user interface where users can quickly and easily use our program.
 
 
 
