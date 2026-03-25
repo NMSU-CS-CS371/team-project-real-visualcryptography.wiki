@@ -3,6 +3,8 @@ The User Story page should be capturing the functionality of the system; this pa
 ## Hardware and external software requirements:
  what kind of hardware, operating system, and other software does your product require to run? Be realistic, if your product does not need a high-performance gaming PC, do not say that it does.
 
+<!-- This is a comment and will NOT show up on the page -->
+
 ## Security: 
 
 describe what level of security your product needs and describe particular information it might have that is sensitive; describe what kind of potential access points exist in your product that someone might use to hack it (e.g., does it receive network communication?).
