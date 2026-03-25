@@ -26,6 +26,7 @@ The users of our program can expect a seamless process where they are able to si
 ### Usability:
 <!-- describe the levels of usability of your system, and relate these to your end user profile. Are there basic and advanced modes or capabilities that need well-separated in your user interface? -->
 
+Our Program is very straightforward and in terms of usability we assess it to be very simple and usable my most. When finished, our program will have a simple user interface that guides the user on how to use the program. All the user has to do is choose a desired image and then they will be prompted to enter a desired message which will then be encoded in the image. Similarly, when the user wants to decode and image they will simply be asked to provide the encoded image, and the program will do the rest of the work.
 
 
 
