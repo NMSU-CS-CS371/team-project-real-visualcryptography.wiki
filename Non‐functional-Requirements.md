@@ -3,7 +3,7 @@
 ### Hardware and external software requirements:
 <!-- what kind of hardware, operating system, and other software does your product require to run? Be realistic, if your product does not need a high-performance gaming PC, do not say that it does. -->
 
-Our program is designed to work on both Windows and macOS
+Our program is implemented in Java and is designed to work on both Windows and macOS. In terms of hardware, it will operate on most computers as long as they have moderate processing and power and memory.
 
 
 
