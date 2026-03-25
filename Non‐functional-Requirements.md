@@ -1,9 +1,8 @@
 The User Story page should be capturing the functionality of the system; this page must describe the nonfunctional requirements of your product. At minimum you must address these categories:
 
 ## Hardware and external software requirements:
- what kind of hardware, operating system, and other software does your product require to run? Be realistic, if your product does not need a high-performance gaming PC, do not say that it does.
+<!-- what kind of hardware, operating system, and other software does your product require to run? Be realistic, if your product does not need a high-performance gaming PC, do not say that it does. -->
 
-<!-- This is a comment and will NOT show up on the page -->
 
 ## Security: 
 
