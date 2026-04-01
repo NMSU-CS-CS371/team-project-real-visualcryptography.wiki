@@ -1,5 +1,5 @@
 
-<img width="3709" height="1913" alt="VisualCrypto" src="https://github.com/user-attachments/assets/fbffb31a-221d-40ab-ba19-6d013eda1549" />
+<img width="3709" height="500" alt="VisualCrypto" src="https://github.com/user-attachments/assets/fbffb31a-221d-40ab-ba19-6d013eda1549" />
 
 
 It is not enough to just have a diagram; the diagram must be explained. So, this page must also include a description of the class-level design of your system: what are the major classes and what are their objects' responsibilities, are they singleton classes, etc. Your document should also discuss control issues, e.g.: Are you using threading? Is there external communication that affects control? Think of it this way: if you were just hiring on to the project starting at this iteration, what would YOU want to be able to read about the system so that you can understand it and start contributing? The good design document will be exactly that (and will get graded highly!).
