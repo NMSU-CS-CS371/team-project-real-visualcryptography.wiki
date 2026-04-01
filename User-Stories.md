@@ -8,10 +8,12 @@ A user must be able to select any desired image which requires that the program 
 
 
 
-Constraints:
+Constraints: 
+None 
 
 
-Effort Estimation:
+Effort Estimation: 
+3
 
 
 Acceptance Test:
@@ -24,12 +26,14 @@ Story:
  As a user, I want to be able to use multiple file types so I can use any image.
 
 Elaboration:
- A user must be able to use the most common file types (png, jpeg, webp, etc.).
+ A user must be able to use the most common file types (png and jpeg)
 
-Constraints:
+Constraints: 
+Every image is converted to a png.
 
 
 Effort Estimation:
+8
 
 
 Acceptance Test:
@@ -44,9 +48,11 @@ Story: As a user, I would like the program to run locally, so that my informatio
 
 Elaboration: Users must have confidence that their information is safe which is best achieved by running the program locally. Running the program locally avoids transmitting unnecessary information over the internet.
 
-Constraints:
+Constraints: 
+None
 
-Effort Estimation:
+Effort Estimation: 
+1
 
 Acceptance Test:
 
@@ -60,8 +66,10 @@ Elaboration:
  If a user adds an image that image must be the same dimensions and have the same quality as before (not blurry or sharp).
 
 Constraints:
+ None
 
-Effort Estimation:
+Effort Estimation: 
+3
 
 Acceptance Test:
 
@@ -71,11 +79,11 @@ Acceptance Test:
 
 Story: As a user, I would like the program to properly encode the image so that I can use it at a later time to retrieve information.
 
-Elaboration: The program must allow users to encode their images which can then be use at a later time to retrieve information.
+Elaboration: The program must allow users to encode their images which can then be used at a later time to retrieve information.
 
-Constraints:
+Constraints: bufferedImage and ImageIo have issues with JPEG files.
 
-Effort Estimation:
+Effort Estimation: 55
 
 Acceptance Test:
 
@@ -87,9 +95,9 @@ Story: As a user, I would like the program to properly decode an image so that I
 
 Elaboration: Users must have confidence that the information embedded in the image is accurate.
 
-Constraints:
+Constraints: None
 
-Effort Estimation:
+Effort Estimation: 21
 
 Acceptance Test:
 
