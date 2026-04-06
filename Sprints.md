@@ -75,9 +75,11 @@ Sprint dates: 03/25/26 - 04/08/26
 ### Sprint goals:  
 For this particular sprint, our goal is to accomplish the decode capability. At this point, our program encodes an image by modifying the least significant bit. Now we need to reverse that process so that the original text can be extracted from the encoded image.
 
-### Sprint scrum master: Dante Stevens
+### Sprint scrum master: 
+Dante Stevens
 
-### Sprint technical lead: Derek Hyman
+### Sprint technical lead: 
+Derek Hyman
 
 ### Sprint velocity:
 For this particular sprint, me managed to primarily address user stories #6 which relates to the decode implementation. Additionally, we worked our way back to address problems with the implementation of user story #5 which relates to our encode capability. Upon completion of the sprint, our program now works properly and produces consistent and accurate results.
