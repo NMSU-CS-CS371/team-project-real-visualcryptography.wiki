@@ -69,7 +69,7 @@ For this particular sprint, we managed to accomplish what we consider to be the 
 
 # Sprint #3:
 
-Sprint dates: 03/18/26 - 03/25/26
+Sprint dates: 03/25/26 - 04/08/26
 
 
 ### Sprint goals:  
@@ -80,10 +80,15 @@ For this particular sprint, our goal is to accomplish the decode capability. At 
 ### Sprint technical lead: Derek Hyman
 
 ### Sprint velocity:
+For this particular sprint, me managed to primarily address user stories #6 which relates to the decode implementation. Additionally, we worked our way back to address problems with the implementation of user story #5 which relates to our encode capability. Upon completion of the sprint, our program now works properly and produces consistent and accurate results.
 
-### Team performance:
+
+### Team performance: 
+For this particular sprint, our team's contribution was spread evenly across the various tasks. As mentioned, we managed to address the decode capability and ensure it works seamlessly with the other implementations of our code. As a small team, the work was evenly spread, and we both contributed to both the implementation and documentation.
+
 
 ### Sprint reflection:
+For this particular sprint, we managed to accomplish what we consider to be one of the most integral parts of our program which is the decode capability. We ran into some complications and quickly realized that we weren't actually encoding the information properly which led to multiple problems. After correcting our issues, we tweaked our decode implementation and everything worked perfectly. Despite the complications, we managed to pivot and shift our approach which yielded great results.
 
 
 # Sprint #4: 
@@ -92,12 +97,14 @@ Sprint dates: 03/25/26 - 04/01/26
 
 ### Sprint goals:
 
-For this particular sprint, we aim to work towards integrating the encode and decode capability. At this point the encode/decode capability has been established but now we aim to get the two to work together seamlessly. The overall goal of this sprint is to refine the program and to ensure that all the moving parts work together in unison.
+For this particular sprint, we aim to work towards integrating the encode and decode capability. At this point the encode/decode capability has been established but now we aim to get the two to work together seamlessly. The overall goal of this sprint is to refine the program and to ensure that all the moving parts work together in unison. Additionally, we aim to lay the groundwork for the implementation of a user interface which is the primary goal of the upcoming sprints.
 
 
 ### Sprint scrum master: 
+Dante Stevens
 
 ### Sprint technical lead: 
+Derek Hyman
 
 ### Sprint velocity:
 
