@@ -1,4 +1,4 @@
-<details>
+<details open>
 <summary>Sprint #1</summary>
 
 
@@ -37,7 +37,12 @@ As a two-man team we roughly contributed half and half for this particular sprin
 
 Upon completion, we managed to accomplish our main goal of establishing basic input/output functionality. We found the input aspect a bit challenging especially as it relates to taking various different file extensions as input. Going forward, we anticipate things going much smoother because we have now established a base upon which we can add additional functionality to address our remaining user stories.
 
- 
+
+</details>
+
+
+<details open>
+<summary>Sprint #2</summary>
 
 # Sprint #2:
 
@@ -68,8 +73,11 @@ For this particular sprint, our team's contribution was spread evenly across the
 ### Sprint reflection:
 For this particular sprint, we managed to accomplish what we consider to be the most important part of our program which is the encode/decode capabilities. We made tremendous progress and we anticipate going forward will be much easier because our program now has a very strong framework which we can use to build on especially when it comes to adding an interface.
 
+</details>
 
 
+<details open>
+<summary>Sprint #3</summary>
 
 # Sprint #3:
 
@@ -95,7 +103,12 @@ For this particular sprint, our team's contribution was spread evenly across the
 
 ### Sprint reflection:
 For this particular sprint, we managed to accomplish what we consider to be one of the most integral parts of our program which is the decode capability. We ran into some complications and quickly realized that we weren't actually encoding the information properly which led to multiple problems. After correcting our issues, we tweaked our decode implementation and everything worked perfectly. Despite the complications, we managed to pivot and shift our approach which yielded great results.
+</details>
 
+
+
+<details open>
+<summary>Sprint #4</summary>
 
 # Sprint #4: 
 
@@ -118,7 +131,11 @@ Derek Hyman
 
 ### Sprint reflection:
 
+</details>
 
+
+<details open>
+<summary>Sprint #5</summary>
 
 # Sprint #5:
 Sprint dates: 05/06/26
@@ -142,4 +159,6 @@ For this particular sprint, we aim to work towards establishing a basic user int
 
 
 ### Sprint Reflection:
+
+</details>
 
