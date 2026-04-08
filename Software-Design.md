@@ -14,7 +14,7 @@ Decode - Similar the Encode class, the Decode class is responsible for handling 
 
 
 
-BitChange - 
+BitChange - The BitChange class is where all the actual changes are made. This particular class calls the
 
 
 <!--
