@@ -3,7 +3,7 @@
 
 
 
-Our program is a Java based program that is designed to perform Image Steganography. The program is built around four main classes including Main, Encode, Decode, and BitChange.
+Our program is a Java based program that is designed to perform Image Steganography. The program is built around four main classes including Main, Encode, Decode, and BitChange which are each explained in detail below:
 
 
 Main - The Main class is essentially where the program starts. The role of the Main class is very simple and it's where the user is able to choose either the encode or decode function. It doesn't perform any direct processing, it simply calls the appropriate methods in either the Encode or Decode class based on user input.
