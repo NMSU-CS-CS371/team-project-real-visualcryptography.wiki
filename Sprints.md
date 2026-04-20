@@ -129,13 +129,11 @@ Derek Hyman
 For this sprint, we managed to refine our code pertaining to user stories #5 and #6 which include the encode and decode capability of the code. Additionally, we managed to lay the groundwork for a user interface which we decided to add to our program. 
 
 ### Team performance:
-For this particular sprint, our team's contribution was spread evenly across the various tasks. As mentioned, we managed to refactor the encode and decode capability to ensure that it works seamlessly with the other implementations of our code.
-
-
- As a small team, the work was evenly spread, and we both contributed to both the implementation and documentation.
+For this particular sprint, our team's contribution was spread evenly across the various tasks. As mentioned, we managed to refactor the encode and decode capability to ensure that it works seamlessly with the other implementations of our code. As a small team, the work was evenly spread, and we both contributed to both the implementation and documentation for the sprint.
 
 
 ### Sprint reflection:
+For sprint #4, we managed to accomplish plenty including refactoring some of our existing code. As mentioned, we refactored the implementation of the encode and decode capability which allowed us to ensure both accuracy and security within our program. Additionally, we managed to lay the groundwork for the implementation of a user interface which is the primary goal of our upcoming sprints. Overall, for this sprint we made great progress and strengthened the accuracy and security of our program.
 
 </details>
 
@@ -152,10 +150,10 @@ For this particular sprint, we aim to work towards establishing a basic user int
 
 
 ### Sprint Scrum Master:
-
+Dante Stevens
 
 ### Sprint technical lead:
-
+Derek Hyman
 
 ### Sprint Velocity:
 
