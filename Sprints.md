@@ -112,7 +112,7 @@ For this particular sprint, we managed to accomplish what we consider to be one 
 
 # Sprint #4: 
 
-Sprint dates: 03/25/26 - 04/01/26
+Sprint dates: 04/08/26 - 04/22/26
 
 ### Sprint goals:
 
@@ -126,8 +126,14 @@ Dante Stevens
 Derek Hyman
 
 ### Sprint velocity:
+For this sprint, we managed to refine our code pertaining to user stories #5 and #6 which include the encode and decode capability of the code. Additionally, we managed to lay the groundwork for a user interface which we decided to add to our program. 
 
 ### Team performance:
+For this particular sprint, our team's contribution was spread evenly across the various tasks. As mentioned, we managed to refactor the encode and decode capability to ensure that it works seamlessly with the other implementations of our code.
+
+
+ As a small team, the work was evenly spread, and we both contributed to both the implementation and documentation.
+
 
 ### Sprint reflection:
 
