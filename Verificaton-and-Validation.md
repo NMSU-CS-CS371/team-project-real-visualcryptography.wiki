@@ -9,5 +9,5 @@ As far as the decoding capability, we ran multiple tests to ensure that the stri
 
 
 
-
+# Validation:
 ,while validation is the idea of whether the product actually meets the customer’s needs (“Did we build the right product?").
