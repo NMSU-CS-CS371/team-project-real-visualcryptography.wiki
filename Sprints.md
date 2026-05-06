@@ -156,13 +156,15 @@ Dante Stevens
 Derek Hyman
 
 ### Sprint Velocity:
-
+Upon completion of sprint 5, we managed to address one of our main goals which was implementing a basic GUI. Implementing the GUI wasn't originally apart of our final goal, but because of our tremendous progress and effort we managed to find extra time that allowed for the implementation of a simple GUI.
 
 
 ### Team Performance:
+For this sprint, the team made tremendous progress. Derek managed to address the user interface while Dante completed the associated paperwork and assisted where needed. Everything came together smoothly and we managed to finish out program with everything working consistently.
 
 
 ### Sprint Reflection:
+For sprint #5, we managed to address our main goal which was to establish a basic GUI to allow for usability. We managed to accomplish this goal and now our program works as intended and produced consistent results. Additionally, we managed to address some small problems that we ran into while implementing the GUI but altogether everything came together and we have a strong completed program that performs as intended.
 
 </details>
 
